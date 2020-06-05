@@ -8,6 +8,8 @@
 ## [▼PC撮影アプリ(waidayo for PC)のダウンロード(Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
 https://nmch1222.booth.pm/items/1779185  
 
+***
+
 ## [▼waidayo向け撮影・配信支援アプリ(Ordayo4V)のダウンロード(Windows専用)](https://sabowl.booth.pm/items/2109251)
 https://sabowl.booth.pm/items/2109251  
 <a href="https://sabowl.booth.pm/items/2109251">
