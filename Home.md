@@ -5,8 +5,8 @@
 <img src="https://github.com/nmchan/waidayo/blob/master/waidayo_qr.png?raw=true" height=150px></img>
 </a>
 
-## [▼シンプルPC撮影アプリ(waidayo for PC)のダウンロード(Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
-## [▼高機能PC撮影アプリ(Ordayo4V)のダウンロード(Windows専用)](https://sabowl.booth.pm/items/2109251)
+## [▼PC撮影アプリ(waidayo for PC)のダウンロード(Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
+## [▼waidayo向け撮影・配信支援アプリ(Ordayo4V)のダウンロード(Windows専用)](https://sabowl.booth.pm/items/2109251)
 <img src="https://github.com/gpsnmeajp/Oredayo/raw/wiki_img/wiki_img/ore3_1.png?raw=true" height=300px></img>
 
 ***
