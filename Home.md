@@ -7,24 +7,28 @@
 
 ***
 
-## [☆基本的な使い方](基本的な使い方)
+## [☆基本的な使い方 - はじめてはこちら](基本的な使い方)
 ## [☆応用的な使い方 - 表情の拡張、パーフェクトシンク](応用的な使い方)
 ## [☆よくある質問集 - 困ったとき、つながらないとき](よくある質問集)
 
 ***
 
-## PC撮影アプリ
+## waidayoと連動するPC撮影アプリ
 ### [▼公式 waidayo for PC (Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
 とてもシンプルに動きます。  
 https://nmch1222.booth.pm/items/1779185  
 
-### [▼有志版 Oredayo4V (Windows専用)](https://sabowl.booth.pm/items/2109251)
+### [▼Oredayo4V (Windows専用)](https://sabowl.booth.pm/items/2109251)
 背景色変更、画質調整、デスクトップマスコット化、透過、仮想Webカメラ、その他色々たくさんついてます。  
 https://sabowl.booth.pm/items/2109251  
 
-### [▼有志版 Oredayo4M (Mac, Linux対応)](https://github.com/gpsnmeajp/Oredayo4M)
+### [▼Oredayo4M (Windows・Mac・Linux対応)](https://github.com/gpsnmeajp/Oredayo4M)
 背景色変更、画質調整、動きフィルタなど。機能が少し限定される代わりに幅広い環境で動きます。  
 https://github.com/gpsnmeajp/Oredayo4M
+
+### [▼バーチャルモーションキャプチャー (Windows専用)](https://vmc.info/)
+VR機器と組み合わせ、全身を動かしながらwaidayoで表情を取り込むことができます。  
+https://vmc.info/
 
 ***
 
