@@ -10,11 +10,11 @@ https://nmch1222.booth.pm/items/1779185
 
 ***
 
-## [▼有志版 高機能PC撮影・配信支援アプリ(Oredayo4V)のダウンロード(Windows専用)](https://sabowl.booth.pm/items/2109251)
+## [▼有志版 高機能PC撮影・配信支援アプリOredayo4V (Windows専用)](https://sabowl.booth.pm/items/2109251)
 背景色変更、画質調整、デスクトップマスコット化、透過、仮想Webカメラ、その他色々ついてます。  
 https://sabowl.booth.pm/items/2109251  
 
-## [▼有志版 高機能PC撮影アプリ(Oredayo4M)のダウンロード(Mac, Linux対応)](https://github.com/gpsnmeajp/Oredayo4M)
+## [▼有志版 高機能PC撮影アプリOredayo4M (Mac, Linux対応)](https://github.com/gpsnmeajp/Oredayo4M)
 背景色変更、画質調整、動きフィルタなど。Windows、Mac、Linuxで動きます。  
 https://github.com/gpsnmeajp/Oredayo4M
 
