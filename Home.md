@@ -30,6 +30,10 @@ https://sabowl.booth.pm/items/2533088
 VR機器と組み合わせ、全身を動かしながらwaidayoで表情を取り込むことができます。  
 https://vmc.info/
 
+### [▼waidayo向け無線アバター転送ツール(SEDSS_Client) (Windows・Mac・Linux対応)](https://sabowl.booth.pm/items/2535168)
+無線LAN経由でwaidayoにアバターを飛ばせます。  
+https://sabowl.booth.pm/items/2535168
+
 ***
 
       
