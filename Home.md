@@ -1,5 +1,5 @@
 # waidayo Wikiへようこそ
-## [▼アプリのダウンロード(iPhoneから)](https://apps.apple.com/jp/app/waidayo/id1513166077)
+## [▼アプリのダウンロード(iPhoneから) / Download app](https://apps.apple.com/jp/app/waidayo/id1513166077)
 <a href="https://apps.apple.com/jp/app/waidayo/id1513166077">
 <img src="https://github.com/nmchan/waidayo/blob/master/waidayo_logo.png?raw=true" height=150px></img> 
 <img src="https://github.com/nmchan/waidayo/blob/master/waidayo_qr.png?raw=true" height=150px></img>
@@ -14,7 +14,7 @@
 ***
 
 ## waidayoと連動するPC撮影アプリ
-### [▼公式 waidayo for PC (Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
+### [▼公式(Official) waidayo for PC (Windows・Mac両対応)](https://nmch1222.booth.pm/items/1779185)
 とてもシンプルに動きます。  
 https://nmch1222.booth.pm/items/1779185  
 
@@ -37,4 +37,4 @@ https://sabowl.booth.pm/items/2535168
 ***
 
       
-## [◀トップページに戻る](https://github.com/nmchan/waidayo)
+## [◀トップページに戻る / Back to top page](https://github.com/nmchan/waidayo)
