@@ -89,7 +89,7 @@ https://booth.pm/ja/items/1801535
 
 ## 2. Install, load and configure VRM
 Open Unity 2018 and install Unity Package.  
-Watch the video below for subsequent settings.
+Watch the video below for subsequent settings.  
 https://www.youtube.com/watch?v=L5dkdnk5c9A
 
 ## 3. Put Unity in playback state
