@@ -45,9 +45,9 @@
 + If you still can't connect, There is no means. 
 
 ## Note
---Multiple apps (waidayo for PC, Bamokya, Oredayo4V / M, VSeeface, etc.) that use the same receiving port on the PC cannot be used at the same time.
---waidayo for PC is loaded if it is T pose. Not loaded for greenback only. Place the VRM file in the correct location.
--(For technicians: Pay particular attention to Virtual Box's virtual NIC. If you prioritize the waidayo network metrics, you don't have to disable it.)
+- Multiple apps (waidayo for PC, Bamokya, Oredayo4V / M, VSeeface, etc.) that use the same receiving port on the PC cannot be used at the same time.
+- waidayo for PC is loaded if it is T pose. Not loaded for greenback only. Place the VRM file in the correct location.
+- (For technicians: Pay particular attention to Virtual Box's virtual NIC. If you prioritize the waidayo network metrics, you don't have to disable it.)
 
 
 ## [◀ Back](https://github.com/nmchan/waidayo/wiki/) 
