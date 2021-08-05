@@ -8,7 +8,7 @@
 ***
 
 ## [☆基本的な使い方 - はじめてはこちら](基本的な使い方) / [EN: Basic usage](BasicUsage)
-## [☆応用的な使い方 - 表情の拡張、パーフェクトシンク](応用的な使い方) / [EN: Advanced usage](AdvancedUsage)
+## [☆応用的な使い方 - 表情の拡張、パーフェクトシンク](応用的な使い方) / [EN: Advanced usage, Perfect sync](AdvancedUsage)
 ## [☆よくある質問集 - 困ったとき、つながらないとき](よくある質問集) / [EN: Frequently Asked Question, When it doesn't work](FAQ)
 
 ***
