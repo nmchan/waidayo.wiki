@@ -22,15 +22,32 @@
     - The automatic loading function of the EVMC4U model is not supported.
     - Please watch the old tutorial video instead of the latest tutorial video of EVMC4U.
     - https://www.youtube.com/watch?v=L5dkdnk5c9A
-- iPhone and PC cannot be connected
-    - Make sure you are connected to the same network (make sure you are connected to the same router)
-    - If you have security software, turn it off and try it.
-    - Let's turn off the Windows firewall
-    - If you have multiple network devices on your PC, try disabling the extra ones.
-    - (For technicians: Pay particular attention to Virtual Box's virtual NIC. If you prioritize the waidayo network metrics, you don't have to disable it.)
-    - (iOS14 or later) Let's check if "Local Network" is on from the settings
-    - If there are multiple apps (waidayo for PC, VMC, Oredayo4V / M, etc.) that use the same receiving port on the PC, please use only one.
+
+## When the model does not work on the PC
 <img src="https://github.com/gpsnmeajp/waidayo/blob/readme_img/img/localnetwork.jpeg?raw=true" width=25%/>
+
++ (iOS14 or later) Make sure that "Local Network" is turned on in the settings.
++ Turn off your iPhone and then turn it on again.
++ Turn off your computer and then turn it on again.
++ If software other than waidayo for PC is running, please stop it.
++ Make sure the model is loaded with waidayo for PC. (There is only a greenback, not loaded if there is no model)
++ Make sure your iPhone is connected to Wi-Fi
++ If your iPhone's VPN connection is on, turn it off
++ If you are using the ad blocking app on your iPhone, please turn it off.
++ Make sure your PC and iPhone are connected to the same network (make sure they are connected to the same router)
++ If your PC has security software, try turning it off.
++ Try turning off the Windows firewall
++ If you have multiple network devices on your PC, please disable the extra ones
++ Finally, turn your iPhone off and then back on again.
++ Finally, turn your computer off and then back on again.
++ If it still does not connect, the router settings (privacy separator) etc. may be working. please confirm.
++ If it still doesn't connect, your PC may be in some abnormal state. please confirm.
++ If you still can't connect, There is no means. 
+
+## Note
+--Multiple apps (waidayo for PC, Bamokya, Oredayo4V / M, VSeeface, etc.) that use the same receiving port on the PC cannot be used at the same time.
+--waidayo for PC is loaded if it is T pose. Not loaded for greenback only. Place the VRM file in the correct location.
+-(For technicians: Pay particular attention to Virtual Box's virtual NIC. If you prioritize the waidayo network metrics, you don't have to disable it.)
 
 
 ## [◀ Back](https://github.com/nmchan/waidayo/wiki/) 
