@@ -26,6 +26,8 @@
 ## When the model does not work on the PC
 <img src="https://github.com/gpsnmeajp/waidayo/blob/readme_img/img/localnetwork.jpeg?raw=true" width=25%/>
 
+Regardless of the software you want to use, follow the steps below to ensure that waidayo for PC works properly. Then try the software you want to use. 
+
 + (iOS14 or later) Make sure that "Local Network" is turned on in the settings.
 + Turn off your iPhone and then turn it on again.
 + Turn off your computer and then turn it on again.
