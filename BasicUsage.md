@@ -45,7 +45,7 @@ https://nmch1222.booth.pm/items/1779185
 Unzip waidayo_pc_004.zip and launch waidayo_pc.exe.  
 If you get a firewall warning, please allow it.  
 
-## 3. Check the IP address
+## 3. Check the IP address (when failed auto connection.)
 Look at the title bar  
 <img src="https://github.com/gpsnmeajp/waidayo/blob/readme_img/img/title.png?raw=true"></img>
 - *The Mac version does not have an IP address display function. Let's search for "Mac IP address confirmation"  
