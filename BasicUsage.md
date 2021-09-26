@@ -45,6 +45,8 @@ https://nmch1222.booth.pm/items/1779185
 Unzip waidayo_pc_004.zip and launch waidayo_pc.exe.  
 If you get a firewall warning, please allow it.  
 
+If the avatar does not appear here and the background is green, double check the location of the VRM.
+
 ## 3. Check the IP address (when failed auto connection.)
 Look at the title bar  
 <img src="https://github.com/gpsnmeajp/waidayo/blob/readme_img/img/title.png?raw=true"></img>
