@@ -22,6 +22,8 @@
     - The automatic loading function of the EVMC4U model is not supported.
     - Please watch the old tutorial video instead of the latest tutorial video of EVMC4U.
     - https://www.youtube.com/watch?v=L5dkdnk5c9A
+- PUKUU (Blendshape) does not work
+    - If you are using an older Face ID-enabled device such as iPhone X, it may not work.
 
 ## When the model does not work on the PC
 <img src="https://github.com/gpsnmeajp/waidayo/blob/readme_img/img/localnetwork.jpeg?raw=true" width=25%/>
