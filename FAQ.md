@@ -31,13 +31,14 @@
 Regardless of the software you want to use, follow the steps below to ensure that waidayo for PC works properly. Then try the software you want to use. 
 
 + (iOS14 or later) Make sure that "Local Network" is turned on in the settings.
++ Make sure your iPhone is connected to Wi-Fi
++ If your iPhone's VPN connection is on, turn it off
++ If you are using an iPhone antivirus app (especially one with VPN or internet fraud protection), please turn it off.
++ If you are using the ad blocking app on your iPhone, please turn it off.
 + Turn off your iPhone and then turn it on again.
 + Turn off your computer and then turn it on again.
 + If software other than waidayo for PC is running, please stop it.
 + Make sure the model is loaded with waidayo for PC. (There is only a greenback, not loaded if there is no model)
-+ Make sure your iPhone is connected to Wi-Fi
-+ If your iPhone's VPN connection is on, turn it off
-+ If you are using the ad blocking app on your iPhone, please turn it off.
 + Make sure your PC and iPhone are connected to the same network (make sure they are connected to the same router)
 + If your PC has security software, try turning it off.
 + Try turning off the Windows firewall
