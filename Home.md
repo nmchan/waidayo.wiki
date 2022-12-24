@@ -7,9 +7,9 @@
 
 ***
 
-## [☆基本的な使い方 - はじめてはこちら](基本的な使い方) / [EN: Basic usage](BasicUsage)
-## [☆応用的な使い方 - 表情の拡張、パーフェクトシンク](応用的な使い方) / [EN: Advanced usage, Perfect sync](AdvancedUsage)
-## [☆よくある質問集 - 困ったとき、つながらないとき](よくある質問集) / [EN: Frequently Asked Question, When it doesn't work](FAQ)
+## [☆基本的な使い方 - はじめてはこちら](/nmchan/waidayo/wiki/基本的な使い方) / [EN: Basic usage](/nmchan/waidayo/wiki/BasicUsage)
+## [☆応用的な使い方 - 表情の拡張、パーフェクトシンク](/nmchan/waidayo/wiki/応用的な使い方) / [EN: Advanced usage, Perfect sync](/nmchan/waidayo/wiki/AdvancedUsage)
+## [☆よくある質問集 - 困ったとき、つながらないとき](/nmchan/waidayo/wiki/よくある質問集) / [EN: Frequently Asked Question, When it doesn't work](/nmchan/waidayo/wiki/FAQ)
 
 ***
 
