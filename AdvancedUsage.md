@@ -1,4 +1,4 @@
-# Advabced usage
+# Advanced usage
 ## Increase the number of Blendshape Proxy targeted for facial capture
 - In waidayo, in addition to the Blend shape defined in the VRM standard, the following are available
     - EYEBROW_ANGRY Eyebrows (Sync mode)
