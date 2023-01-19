@@ -30,6 +30,9 @@
 
 Regardless of the software you want to use, follow the steps below to ensure that waidayo for PC works properly. Then try the software you want to use. 
 
++ Execute the following with administrator privileges to create a firewall permission rule.  
+ `netsh advfirewall firewall add rule name="waidayo" dir=in action=allow protocol=udp localport=39500,39539,39540 profile=private,public localip=any
+`
 + (iOS14 or later) Make sure that "Local Network" is turned on in the settings.
 + Make sure your iPhone is connected to Wi-Fi
 + If your iPhone's VPN connection is on, turn it off
